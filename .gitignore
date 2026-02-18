@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Environment and local config
+.env
+*.local
+
+# Model/data artifacts
+Dataset/
+Flask/uploads/
+*.h5
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.vscode/
